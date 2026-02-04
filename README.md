@@ -9,4 +9,7 @@ M: modified
 A: staging area
 ?? untracked
 
-git diff view
+git diff : all changes made from last commit
+git diff --staged (--cached): show what has been staged
+git -m : open a editor that you can input the commit messages.
+git -a -m "xxx" : automatically stage all the chages made
