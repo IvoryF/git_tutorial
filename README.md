@@ -13,3 +13,5 @@ git diff : all changes made from last commit
 git diff --staged (--cached): show what has been staged
 git -m : open a editor that you can input the commit messages.
 git -a -m "xxx" : automatically stage all the chages made
+
+git rm  ： delete the file from working dir, and woundn't show       
