@@ -14,5 +14,5 @@ git diff --staged (--cached): show what has been staged
 git -m : open a editor that you can input the commit messages.
 git -a -m "xxx" : automatically stage all the chages made, wouldn't affect untracked files.
 
-git rm  ： delete from both the directory and git repository. automatcially staged, ready to be committed.
-   
+git rm  ： delete from both the directory and git repository from staging area.
+git rm --cached  : only remove it from staging area, to untracked. wouldn't delete the file

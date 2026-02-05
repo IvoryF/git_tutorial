@@ -1,0 +1,1 @@
+本地模型推理 Runtime 支持：支持 Xinference、OpenLLM、LocalAI、ChatGLM、Ollama、NVIDIA TIS 
