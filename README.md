@@ -18,3 +18,5 @@ git rm  ： delete from both the directory and git repository from staging area.
 git rm --cached  : only remove it from staging area, to untracked. wouldn't delete the file
 
 git commit --amend,   run right after one commit, stage new files to the last commit.    sss
+
+git restore -- staged 
