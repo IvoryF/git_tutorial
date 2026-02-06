@@ -4,6 +4,8 @@
 |commit
 3. database
 
+git config --list --show-origin : show all configs
+
 git status -s
 M: modified
 A: staging area
@@ -29,3 +31,11 @@ git log --oneline --decorate: 可查看branch指向的commit
 git log <branchname> --oneline --graph: 查看特定branch的log.
 
 git log --oneline --decorate --graph --all
+
+
+undo pull:
+git reset --hard HEAD~1 # move back to the commit before the pull
+git reflog : #find the commit hash before pull
+git reset --hard <commit hash>
+
+git revert -m 1 HEAD : # create a new commit that revert the last commit
