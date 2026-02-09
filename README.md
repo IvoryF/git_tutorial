@@ -60,3 +60,13 @@ git remote add <shortname> <url>: Adding Remote Repositories
 
 
 BRANCH:
+git branch --move <oldbranch> <newbranch>
+git push origin --delete <branch> # 删除远程分支
+
+git branch -vv : 显示所有分支，以及当前本地分支链接的远程分支（if exists）
+
+# Add the remote repository if it doesn't exist
+git remote add remote_test https://github.com/username/repository.git
+
+# Push your local branch to the remote repository
+git push -u remote_test main
